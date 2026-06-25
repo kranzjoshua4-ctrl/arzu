@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand core – Pantone 7693 C / 305 C / 354 C */
+  --color-primary: #004876;
+  --color-primary-dark: #003958;
+  --color-primary-50: #e6f2f7;
+  --color-primary-100: #cce5ef;
+  --color-primary-200: #99cbe0;
+  --color-primary-300: #66b1d0;
+  --color-primary-400: #3397c1;
+
+  --color-secondary: #54c8e8;
+  --color-secondary-50: #eef9fc;
+  --color-secondary-100: #ddf3f9;
+  --color-secondary-200: #bbe7f3;
+  --color-secondary-300: #99dbed;
+  --color-secondary-400: #77cfe7;
+
+  --color-accent: #00ae42;
+  --color-accent-50: #e6f9ee;
+  --color-accent-100: #ccf3dd;
+  --color-accent-200: #99e7bb;
+  --color-accent-300: #66db99;
+  --color-accent-400: #33cf77;
+
+  --color-background: #fafafa;
+  --color-card: #ffffff;
+  --color-text-primary: #002a40;
+  --color-text-secondary: #5a6b75;
+  --color-border: #dce8ee;
+  --shadow-card: 0 10px 40px rgba(0, 72, 118, 0.06);
+  --shadow-floating: 0 20px 60px rgba(0, 72, 118, 0.08);
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-50: var(--color-primary-50);
+  --color-primary-100: var(--color-primary-100);
+  --color-primary-200: var(--color-primary-200);
+  --color-primary-300: var(--color-primary-300);
+  --color-primary-400: var(--color-primary-400);
+
+  --color-secondary: var(--color-secondary);
+  --color-secondary-50: var(--color-secondary-50);
+  --color-secondary-100: var(--color-secondary-100);
+  --color-secondary-200: var(--color-secondary-200);
+  --color-secondary-300: var(--color-secondary-300);
+  --color-secondary-400: var(--color-secondary-400);
+
+  --color-accent: var(--color-accent);
+  --color-accent-50: var(--color-accent-50);
+  --color-accent-100: var(--color-accent-100);
+  --color-accent-200: var(--color-accent-200);
+  --color-accent-300: var(--color-accent-300);
+  --color-accent-400: var(--color-accent-400);
+
+  --color-background: var(--color-background);
+  --color-card: var(--color-card);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border: var(--color-border);
+  --font-sans: var(--font-montserrat);
+  --font-serif: var(--font-montserrat);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+}
+
+.text-gradient-wunsch {
+  background: linear-gradient(135deg, #54c8e8 0%, #3ab4d4 50%, #54c8e8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-wunsch {
+  background: linear-gradient(135deg, #54c8e8 0%, #3ab4d4 50%, #54c8e8 100%);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-floating {
+  box-shadow: var(--shadow-floating);
+}
+
+.section-padding {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+}
